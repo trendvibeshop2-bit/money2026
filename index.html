@@ -1,10 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="bn">
 <head>
-    <title>My First Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONEY2026 OFFICIAL - Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
-<body style="text-align: center; font-family: Arial; margin-top: 50px;">
-    <h1>Hello World!</h1>
-    <p>আমার প্রথম ওয়েবসাইট ফ্রিতে লাইভ হলো!</p>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="logo">
+            <!-- replace image with your logo later -->
+            <img src="logo.png" alt="MONEY2026 Logo"> 
+        </div>
+        <div class="header-right">
+            <button class="header-btn dep">ডেপোজিট</button>
+            <button class="header-btn wit">উত্তোলন</button>
+            <div class="profile-icon">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Area: Sidebar + Main Content -->
+    <div class="main-container">
+        
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-home"></i> হোম</a></li>
+                    <li><a href="#"><i class="fas fa-fire"></i> হট গেমস</a></li>
+                    <li><a href="#"><i class="fas fa-trophy"></i> পুরস্কার কেন্দ্র</a></li>
+                    <li><a href="#"><i class="fas fa-satellite-dish"></i> লাইভ</a></li>
+                    <li><a href="#"><i class="fas fa-info-circle"></i> নোটিশ</a></li>
+                    <li><a href="#"><i class="fas fa-phone-alt"></i> যোগাযোগ</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content">
+            
+            <!-- Banner Slider Area -->
+            <section class="banner-area">
+                <div class="banner">
+                    <img src="banner.jpg" alt="Promotion Banner">
+                </div>
+            </section>
+
+            <!-- Game/Function Icon Grid -->
+            <section class="icon-grid">
+                <div class="icon-item"><i class="fas fa-money-bill-wave"></i><p>উত্তোলন</p></div>
+                <div class="icon-item"><i class="fas fa-dollar-sign"></i><p>ডেপোজিট</p></div>
+                <div class="icon-item"><i class="fas fa-piggy-bank"></i><p>রেফার</p></div>
+                <div class="icon-item"><i class="fas fa-question-circle"></i><p>সাহায্য</p></div>
+                <div class="icon-item"><i class="fas fa-sign-out-alt"></i><p>লগআউট</p></div>
+            </section>
+
+            <!-- Game Card Section -->
+            <section class="game-section">
+                <h2>গরম খেলা</h2>
+                <div class="game-cards">
+                    <div class="game-card"> <i class="fas fa-gamepad"></i> Game 1 </div>
+                    <div class="game-card"> <i class="fas fa-gamepad"></i> Game 2 </div>
+                    <div class="game-card"> <i class="fas fa-gamepad"></i> Game 3 </div>
+                    <div class="game-card"> <i class="fas fa-gamepad"></i> Game 4 </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Floating Contact (like WhatsApp in screen shot) -->
+    <div class="floating-contact">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
 </body>
 </html>
